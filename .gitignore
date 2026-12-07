@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated reports
+projects/*/output/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
